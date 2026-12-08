@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b35">
+  <meta name="description" content="Portal de segurança e boas práticas do Biotério Setorial do Departamento de Farmacologia da UFSC.">
+  <title>Segurança e Boas Práticas | Biotério Setorial · UFSC</title>
+  <style>
+    :root{--green:#173b35;--green2:#28594f;--ink:#1b2d29;--muted:#66756f;--paper:#f7f8f6;--line:#e1e7e3;--mint:#eaf1ed}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+    .wrap{width:min(1040px,calc(100% - 40px));margin:auto}
+    .top{background:var(--green);color:#e7f0eb;font-size:.73rem;letter-spacing:.07em}
+    .top .wrap{height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .identity{display:flex;align-items:center;gap:10px;font-weight:700}
+    .seal{width:27px;height:27px;border:1px solid #a9c0b5;border-radius:50%;display:grid;place-items:center;font-size:.62rem;letter-spacing:-.05em}
+    header{background:linear-gradient(120deg,#173b35,#2c5b50);color:white;padding:66px 0 62px;position:relative;overflow:hidden}
+    header:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff18;border-radius:50%;right:-120px;top:-210px;box-shadow:0 0 0 42px #ffffff08,0 0 0 84px #ffffff06}
+    .eyebrow{margin:0 0 15px;color:#c5d8cf;font-size:.7rem;font-weight:750;letter-spacing:.16em;text-transform:uppercase}
+    h1{font:500 clamp(2.5rem,6vw,4.4rem)/1.03 Georgia,"Times New Roman",serif;letter-spacing:-.035em;margin:0;max-width:700px}
+    .lead{max-width:590px;color:#dbe7e1;font-size:1rem;margin:20px 0 0}
+    .meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;color:#d0dfd8;font-size:.8rem}
+    .meta span{display:flex;align-items:center;gap:8px}.dot{width:5px;height:5px;background:#bad3c6;border-radius:50%}
+    main{padding:48px 0 70px}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:22px}
+    .kicker{margin:0 0 6px;color:var(--green2);font-size:.68rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+    h2{font:500 2rem/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.025em;margin:0}
+    .section-note{max-width:380px;margin:0;color:var(--muted);font-size:.84rem}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .doc{display:flex;gap:16px;padding:22px;background:#fff;border:1px solid var(--line);border-radius:13px;text-decoration:none;min-height:150px;transition:.18s ease}
+    .doc:hover{transform:translateY(-2px);border-color:#b8cbc1;box-shadow:0 12px 30px #183b3510}
+    .file-icon{width:43px;height:48px;flex:none;border-radius:9px;background:var(--mint);display:grid;place-items:center;color:var(--green2)}
+    .file-icon svg{width:22px;height:22px}
+    .doc-body{min-width:0}.type{font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:#74837c;font-weight:800;margin:0 0 7px}
+    .doc h3{font-size:1rem;line-height:1.3;margin:0 0 7px;font-weight:700}.desc{font-size:.81rem;color:var(--muted);margin:0}
+    .action{display:flex;align-items:center;gap:7px;color:var(--green2);font-size:.75rem;font-weight:750;margin-top:13px}
+    .notice{margin-top:25px;padding:18px 20px;background:#eff4f0;border:1px solid #dce6df;border-radius:11px;display:flex;gap:13px}
+    .notice svg{width:19px;height:19px;flex:none;color:var(--green2);margin-top:2px}
+    .notice strong{font-size:.83rem;display:block;margin-bottom:3px}.notice p{font-size:.78rem;color:#607068;margin:0}
+    .contact{margin-top:52px;padding:26px 29px;background:white;border:1px solid var(--line);border-radius:13px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .contact h2{font-size:1.55rem}.contact p{font-size:.83rem;color:var(--muted);margin:7px 0 0;max-width:570px}
+    .contact-aside{text-align:right;color:#718078;font-size:.73rem;line-height:1.55}
+    footer{background:#edf1ee;border-top:1px solid var(--line);padding:21px 0;color:#65736d;font-size:.72rem}
+    footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:680px){
+      .wrap{width:calc(100% - 32px)}.top .wrap{height:auto;min-height:42px;font-size:.61rem}
+      .top .wrap>span{display:none}header{padding:49px 0 45px}.lead{font-size:.93rem}
+      main{padding:36px 0 48px}.section-head{display:block}.section-note{margin-top:10px}
+      .grid{grid-template-columns:1fr;gap:11px}.doc{min-height:0;padding:18px}
+      .contact{display:block;padding:22px}.contact-aside{text-align:left;margin-top:15px}
+      h2{font-size:1.75rem}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.doc{transition:none}.doc:hover{transform:none}}
+  </style>
+</head>
+<body>
+  <div class="top"><div class="wrap">
+    <div class="identity"><span class="seal">UFSC</span><span>UNIVERSIDADE FEDERAL DE SANTA CATARINA</span></div>
+    <span>DEPARTAMENTO DE FARMACOLOGIA</span>
+  </div></div>
+
+  <header><div class="wrap">
+    <p class="eyebrow">Biotério Setorial · Departamento de Farmacologia</p>
+    <h1>Segurança e<br>boas práticas</h1>
+    <p class="lead">Um ponto de acesso aos procedimentos, manuais e orientações para o trabalho seguro no biotério e nos laboratórios associados.</p>
+    <div class="meta"><span><i class="dot"></i> Documentação de referência</span><span><i class="dot"></i> Acesso rápido pelo celular</span></div>
+  </div></header>
+
+  <main class="wrap">
+    <section aria-labelledby="docs-title">
+      <div class="section-head"><div><p class="kicker">Biblioteca de documentos</p><h2 id="docs-title">Manuais e procedimentos</h2></div>
+        <p class="section-note">Selecione um documento para consultar o material disponibilizado pela equipe responsável.</p>
+      </div>
+
+      <div class="grid" id="documents">
+        <!--
+          COMO ADICIONAR OU ALTERAR DOCUMENTOS:
+          1. Substitua href="#" pelo link de compartilhamento do PDF no Google Drive.
+          2. Edite categoria, título e descrição.
+          3. Remova data-placeholder="true" depois de inserir o link.
+          4. Copie um cartão inteiro para adicionar outro documento.
+        -->
+        <a class="doc" href="#" data-placeholder="true">
+          <span class="file-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 3.8h7l4 4V20H7a2 2 0 0 1-2-2V5.8a2 2 0 0 1 2-2Z"/><path d="M14 4v4h4M8 13h7M8 16.5h7"/></svg></span>
+          <span class="doc-body"><p class="type">Biossegurança · PDF</p><h3>Manual de biossegurança</h3><p class="desc">Orientações gerais, equipamentos de proteção e práticas seguras.</p><span class="action">Documento em breve →</span></span>
+        </a>
+        <a class="doc" href="#" data-placeholder="true">
+          <span class="file-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 3.8h7l4 4V20H7a2 2 0 0 1-2-2V5.8a2 2 0 0 1 2-2Z"/><path d="M14 4v4h4M8 13h7M8 16.5h7"/></svg></span>
+          <span class="doc-body"><p class="type">Procedimentos operacionais · PDF</p><h3>POPs do biotério</h3><p class="desc">Procedimentos operacionais padrão para as rotinas da unidade.</p><span class="action">Documento em breve →</span></span>
+        </a>
+        <a class="doc" href="#" data-placeholder="true">
+          <span class="file-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 3.8h7l4 4V20H7a2 2 0 0 1-2-2V5.8a2 2 0 0 1 2-2Z"/><path d="M14 4v4h4M8 13h7M8 16.5h7"/></svg></span>
+          <span class="doc-body"><p class="type">OGMs e vetores virais · PDF</p><h3>Manipulação e descarte de AAVs</h3><p class="desc">Orientações de trabalho, descontaminação e gerenciamento de resíduos.</p><span class="action">Documento em breve →</span></span>
+        </a>
+        <a class="doc" href="#" data-placeholder="true">
+          <span class="file-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 3.8h7l4 4V20H7a2 2 0 0 1-2-2V5.8a2 2 0 0 1 2-2Z"/><path d="M14 4v4h4M8 13h7M8 16.5h7"/></svg></span>
+          <span class="doc-body"><p class="type">Resíduos · PDF</p><h3>Segregação e descarte de resíduos</h3><p class="desc">Classificação, acondicionamento e destinação dos resíduos.</p><span class="action">Documento em breve →</span></span>
+        </a>
+      </div>
+
+      <div class="notice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5M12 7.5h.01"/></svg>
+        <div><strong>Utilize sempre a versão vigente</strong><p>Antes de iniciar uma atividade, confirme se o procedimento aplicável está atualizado e se você recebeu o treinamento necessário. Em caso de dúvida, consulte o responsável pelo biotério.</p></div>
+      </div>
+    </section>
+
+    <section class="contact" aria-label="Orientação e suporte"><div>
+      <p class="kicker">Orientação e suporte</p><h2>Precisa de orientação?</h2>
+      <p>Em caso de dúvida sobre procedimentos, biossegurança ou documentação, procure a equipe responsável pelo biotério.</p>
+    </div><div class="contact-aside">BIOTÉRIO SETORIAL<br>Departamento de Farmacologia · UFSC</div></section>
+  </main>
+
+  <footer><div class="wrap"><span>Biotério Setorial · Departamento de Farmacologia · UFSC</span><span>Portal de Segurança e Boas Práticas</span></div></footer>
+
+  <script>
+    document.querySelectorAll('[data-placeholder="true"]').forEach(card => {
+      card.addEventListener('click', event => {
+        if (card.getAttribute('href') === '#') {
+          event.preventDefault();
+          alert('Este documento ainda não foi publicado no portal.');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
